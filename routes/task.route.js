@@ -10,6 +10,6 @@ router.get('/',getAllTasks);
 
 router.post('/',createTask);
 
-router.patch('/',updateTask);
+router.patch('/:id',updateTask);
 
 module.exports = router;
