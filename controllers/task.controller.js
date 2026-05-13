@@ -63,7 +63,7 @@ const updateTask = async(req,res) => {
 
         return res.json({
             message: `Task updated successfully!`,
-            data: updateTask
+            data: updatedTask
         });
     }
     catch(error){
